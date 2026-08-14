@@ -1,0 +1,1 @@
+window.CCScore={eff(a,p){return Math.max(0,Math.min(100,100-Math.max(0,a-p)/Math.max(1,p)*100))},round(a,e){return Math.round(a*.7+e*.3)},final(s){return Math.round(((s.warehouse||0)+(s.power||0)+(s.automaton||0)+(s.grand||0))/4)}};
